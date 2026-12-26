@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->```console
 nishitha@github:~$ whoami
-Sai Nishitha Muraharisetty (Nik) · Software Engineer · Java | Python | C++
+Sai Nishitha Muraharisetty · Software Engineer · Java | Python | C++
 ```
 
 **MS in Computer Science, George Mason University (Dec 2026)** · 2 years at Hitachi Energy · Looking for SDE roles
