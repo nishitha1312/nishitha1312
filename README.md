@@ -27,4 +27,4 @@ Sai Nishitha Muraharisetty · Software Engineer · Java | Python | C++
 
 ## Contact
 
-📫 [sainishitha1312@gmail.com](mailto:sainishitha1312@gmail.com) · 💼 [LinkedIn](https://https://www.linkedin.com/in/nishitham/)
+📫 [sainishitha1312@gmail.com](mailto:sainishitha1312@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/nishitham/)
