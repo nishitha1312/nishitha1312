@@ -9,7 +9,7 @@ Sai Nishitha Muraharisetty · Software Engineer · Java | Python | C++
 - ⚡ Refactored C++ logic in engineering tools, taking load times from **10–15 minutes to about a minute or less**
 - 🛠️ Built and deployed a reporting workflow tool (.NET + SQL) used by **200+ internal engineers**
 - ☸️ Shipped a web app on Kubernetes with **3 replicas** and a Jenkins CI/CD pipeline
-- 🎓 **3.69 GPA** in MS Computer Science
+- 🎓 **3.7 GPA** in MS Computer Science
 
 ## Projects
 
