@@ -1,9 +1,7 @@
-# Hi there 👋
-
+```console
 nishitha@github:~$ whoami
 Sai Nishitha Muraharisetty · Software Engineer · Java | Python | C++
 ```
-
 **MS in Computer Science, George Mason University (Dec 2026)** · 2 years at Hitachi Energy · Looking for SDE roles
 
 ## Impact
